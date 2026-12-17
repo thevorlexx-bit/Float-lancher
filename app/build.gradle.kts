@@ -3,10 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 android {
-    namespace = "com.example.floatlauncher"
+    namespace = "com.robi.island"
     compileSdk = 34
     defaultConfig {
-        applicationId = "com.example.floatlauncher"
+        applicationId = "com.robi.island"
         minSdk = 26
         targetSdk = 34
         versionCode = 1
@@ -17,4 +17,8 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
+}
+dependencies {
+    implementation("androidx.core:core-ktx:1.13.1")
+    implementation("androidx.activity:activity-ktx:1.9.1")
 }
